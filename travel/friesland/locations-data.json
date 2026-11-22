@@ -55,6 +55,16 @@
       "description": "Eetcafé, cafetaria and pizza in one, and the only place in the village for an evening meal. Three awards at the Nederlandse Horecaprijzen"
     },
     {
+      "name": "Elgersma Rijwielen",
+      "link": "https://elgersmarijwielen.nl/",
+      "category": "sport",
+      "city": "Witmarsum",
+      "icon": "🚲",
+      "color": "#1E88E5",
+      "coordinates": [53.101882873187186, 5.466144574079042],
+      "description": "Bike shop that also rents bikes. Tue-Fri 08:30-17:30, Sat to 16:00, shut 12:00-13:00, Sun and Mon. Call ahead: 0517-532551"
+    },
+    {
       "name": "Kazemattenmuseum Kornwerderzand",
       "wiki": "https://nl.wikipedia.org/wiki/Kazemattenmuseum",
       "link": "https://www.kazemattenmuseum.nl/",
@@ -74,7 +84,7 @@
       "icon": "🥾",
       "color": "#7CB342",
       "coordinates": [53.07329061773994, 5.341682326905505],
-      "description": "Walk out along the sluices to the pier, past the casemates and the free Vismigratierivier viewpoint. The 4 km path on to Zurich is reachable from the Frisian side; crossing the whole dijk is not, as the fietsbus stops 1 Nov to 1 Mar. Come back after dark: Roosegaarde clad these 1932 sluice gates in retro-reflective prisms, so they use no power and light up in your own headlights as you drive past"
+      "description": "Walk the 4 km path east to Zurich from the Frisian side. Come back after dark: Roosegaarde clad these 1932 sluice gates in retro-reflective prisms, so they use no power and light up in your own headlights as you drive past"
     },
     {
       "name": "Willemshaven & pier",
@@ -85,7 +95,7 @@
       "icon": "⚓",
       "color": "#E8792B",
       "coordinates": [53.17442934427701, 5.410010276767785],
-      "description": "Park here and walk the quays out to the pier for a view over the Wadden Sea, with the Vlieland ferries and fishing fleet passing. Lightship Jenni Baynton, the 11Fountains sperm-whale fountain, and the old lighthouse nearby"
+      "description": "Park here and walk the quays out to the pier for a view over the Wadden Sea, with the Vlieland ferries and fishing fleet passing. Lightship Jenni Baynton, the 11Fountains sperm-whale fountain, and the old lighthouse nearby. Two free town walks start close by: ask at the Toeristisch Informatiepunt on the Waddenpromenade"
     },
     {
       "name": "Havenbrouwerij Het Brouwdok",
@@ -125,7 +135,7 @@
       "icon": "🕰️",
       "color": "#0097A7",
       "coordinates": [53.06198524229551, 5.522941753887695],
-      "description": "Inside the 1615 town hall where the town walk starts: southwest Fryslân told through Titus Brandsma, Gysbert Japicx and Grutte Pier. Open seven days, Mon to Sat 10:00-17:00 and Sun 12:00-17:00. €9.00 adult, €5.00 for 6-17. The tower loft is the highlight and is reserved separately"
+      "description": "Inside the 1615 town hall where the town walk starts: southwest Fryslân through Titus Brandsma, Gysbert Japicx and Grutte Pier. Mon-Sat 10:00-17:00, Sun 12:00-17:00. €9.00 adult, €5.00 for 6-17. The tower loft is the highlight, reserved separately"
     },
     {
       "name": "Us Heit, De Friese Bierbrouwerij",
@@ -157,7 +167,7 @@
       "icon": "⛴️",
       "color": "#808080",
       "coordinates": [53.357097000752454, 5.216178552613538],
-      "description": "Where the ferry lands. No permit needed to bring a car, unlike Vlieland, but a winter return runs about €205 and excludes passengers, so go on foot and use the island bus"
+      "description": "Where the ferry lands. Go on foot and use the island bus"
     },
     {
       "name": "Zeehondentocht WadExperience",
@@ -177,7 +187,7 @@
       "icon": "🍺",
       "color": "#FFC107",
       "coordinates": [53.35907298988285, 5.2147481741206505],
-      "description": "Proeflokaal of Schoemrakker, the island brewery behind it at the foot of the Brandaris, with all its beers on tap. No tours at present"
+      "description": "Proeflokaal of Schoemrakker, the island brewery behind it at the foot of the Brandaris, with all its beers on tap"
     },
     {
       "name": "Veerdam Oost-Vlieland",
@@ -259,7 +269,7 @@
       "icon": "🦆",
       "color": "#7CB342",
       "coordinates": [52.97197581364638, 5.409707082716544],
-      "description": "Plateau over the Warkumerwaard, which is closed to the public, so viewpoints are the only way in. Ducks and geese in winter. Hard surface throughout: park just before camping It Soal, past the surf school to the beach, then right. Paid. No dogs"
+      "description": "Plateau over the Warkumerwaard. Ducks and geese in winter. Hard surface throughout: park just before camping It Soal, past the surf school to the beach, then right. Paid. No dogs"
     },
     {
       "name": "Hindeloopen town walk",
@@ -309,7 +319,7 @@
       "icon": "🐟",
       "color": "#C2185B",
       "coordinates": [52.94419479108421, 5.401910457702081],
-      "description": "On the old harbour, Michelin-listed for regional cooking at €€. Own kitchen garden, house-smoked IJsselmeer eel, game in winter. Winter lunch only, 12:00-17:00, but daily from 18 Dec to 3 Jan. The 11:00-21:00 listed online is summer hours"
+      "description": "On the old harbour, Michelin-listed for regional cooking at €€. Own kitchen garden, house-smoked IJsselmeer eel, game in winter. Winter lunch only, 12:00-17:00, but daily from 18 Dec to 3 Jan"
     },
     {
       "name": "Sloten town walk",
@@ -350,7 +360,7 @@
       "icon": "🥃",
       "color": "#FFC107",
       "coordinates": [53.03255492976565, 5.6641000190513],
-      "description": "Beerenburg made in the same house since 1864, six generations on one recipe, in a building dated 1484 a few doors along the town walk. Shop open Mon to Sat, shut Sundays and holidays. No distillery tours in Nov or Dec"
+      "description": "Beerenburg made in the same house since 1864, six generations on one recipe, in a building dated 1484 a few doors along the town walk. Shop open Mon to Sat, shut Sundays and holidays"
     },
     {
       "name": "Sneek town walk",
@@ -362,6 +372,16 @@
       "color": "#E8792B",
       "coordinates": [53.032474685992916, 5.6632614385404185],
       "description": "Largest of the four, so the one with shops and cafés open on a winter day. The Waterpoort of about 1492 is the sight, Fortuna fountain behind it. €3 route from the museum, 2.5 to 3.5 km. Sunday parking paid 13:00 to 21:00"
+    },
+    {
+      "name": "Nationaal Modelspoor Museum",
+      "link": "https://www.modelspoormuseum.nl/",
+      "category": "museum",
+      "city": "Sneek",
+      "icon": "🚂",
+      "color": "#0097A7",
+      "coordinates": [53.02274012723982, 5.673883640392933],
+      "description": "Model railway layouts in several scales: Dutch, German and Swiss trains. Tue-Sun 12:00-17:00, Sat from 10:00. Shut Mondays and New Year's Eve and Day"
     },
     {
       "name": "Wintervaren, Sloep Events Friesland",
@@ -385,6 +405,16 @@
       "description": "90 min through the open-air Zuiderzee village lit up in the dark, the only way to see it in winter. Ends 3 Jan, shut 31 Dec and 1 Jan. Free parking at Enkhuizerzand"
     },
     {
+      "name": "Marinemuseum",
+      "link": "https://www.marinemuseum.nl/nl/bezoek/",
+      "category": "museum",
+      "city": "Den Helder",
+      "icon": "🚢",
+      "color": "#0097A7",
+      "coordinates": [52.963881353680186, 4.771754098060375],
+      "description": "Three warships you board, including the submarine Tonijn. Open daily in the school holidays."
+    },
+    {
       "name": "Fries Museum",
       "wiki": "https://en.wikipedia.org/wiki/Fries_Museum",
       "link": "https://www.friesmuseum.nl/te-zien-en-te-doen",
@@ -403,7 +433,18 @@
       "icon": "🔑",
       "color": "#0097A7",
       "coordinates": [53.199910366044236, 5.800240132504012],
-      "description": "A 1593 prison that held people until 2007. The H-wing cell block is free, seven days a week: mug shots, small exhibitions, the open-air exercise cages, and craft shops trading out of the cells. A former warder runs 2 h tours of the A-wing, the bunker and the isolation cellars, Sat 14:00 and 16:00 and Sun 11:00, twelve people maximum, booked ahead"
+      "description": "A 1593 prison that held people until 2007. The H-wing is free seven days a week: mug shots, the open-air exercise cages, craft shops trading out of the cells. A former warder runs 2 h tours of the A-wing, the bunker and the isolation cellars, Sat 14:00 and 16:00, Sun 11:00, twelve places, book ahead"
+    },
+    {
+      "name": "Keramiekmuseum Princessehof",
+      "wiki": "https://en.wikipedia.org/wiki/Princessehof_Ceramics_Museum",
+      "link": "https://www.princessehof.nl/",
+      "category": "museum",
+      "city": "Leeuwarden",
+      "icon": "🫖",
+      "color": "#0097A7",
+      "coordinates": [53.20304698175546, 5.791734852254377],
+      "description": "Escher was born here in 1898. In the cellar of his birth house, Leon Keer's anamorphic mural of Hol en Bol runs across wall and ceiling and resolves from one spot only. Also the national ceramics museum. Tue-Sun 11:00-17:00."
     },
     {
       "name": "Elfstedenhal",
@@ -445,7 +486,7 @@
       "icon": "🗼",
       "color": "#7CB342",
       "coordinates": [52.959215371652284, 6.346619255675518],
-      "description": "A 33 m tower shaped like a pine trunk, on the 27 m drift dune that is the highest point of the Frisian mainland. The top three platforms have glass floors and face Friesland, Groningen and Drenthe. €2.50, free under 4, lift as well as stairs. Winter hours are given as both 10:00-17:00 and 10:00-18:00"
+      "description": "A 33 m tower shaped like a pine trunk, on the 27 m drift dune that is the highest point of the Frisian mainland. The top three platforms have glass floors and face Friesland, Groningen and Drenthe. €2.50, free under 4, lift as well as stairs. Opens 10:00 in winter"
     },
     {
       "name": "Zwemcentrum De Welle",
