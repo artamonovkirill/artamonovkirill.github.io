@@ -89,7 +89,6 @@
     {
       "name": "Willemshaven & pier",
       "wiki": "https://nl.wikipedia.org/wiki/Haven_van_Harlingen",
-      "link": "https://www.willemshaven.nl/",
       "category": "walk",
       "city": "Harlingen",
       "icon": "⚓",
@@ -109,7 +108,6 @@
     {
       "name": "Bolsward town walk",
       "wiki": "https://nl.wikipedia.org/wiki/Stadhuis_van_Bolsward",
-      "link": "https://www.detiid.nl/",
       "category": "walk",
       "city": "Bolsward",
       "icon": "🥾",
@@ -161,7 +159,6 @@
     {
       "name": "West-Terschelling harbour",
       "wiki": "https://nl.wikipedia.org/wiki/West-Terschelling",
-      "link": "https://www.vvvterschelling.nl/",
       "category": "islands",
       "city": "Terschelling",
       "icon": "⛴️",
@@ -192,7 +189,6 @@
     {
       "name": "Veerdam Oost-Vlieland",
       "wiki": "https://en.wikipedia.org/wiki/Vlieland",
-      "link": "https://vlieland.net/",
       "category": "islands",
       "city": "Vlieland",
       "icon": "⛴️",
@@ -294,22 +290,73 @@
     },
     {
       "name": "Nieuwjaarsduik Lemmer",
-      "link": "https://www.beachclublemmer.nl/evenementen",
+      "link": "https://www.hartvanlemmer.nl/agenda/nieuwjaarsduik-lemmer/",
       "category": "event",
       "city": "Lemmer",
       "icon": "🐻‍❄️",
       "color": "#7E57C2",
       "coordinates": [52.84411339394511, 5.701429109688892],
-      "description": "Official Unox duik off the Baai van Lemmer, early afternoon, with sign-up at the Beachclub an hour before. Changing rooms and hot showers at zwembad Ny Sudersé, snert after"
+      "description": "Listed for 1 Jan 2027 on the beach at the Baai van Lemmer. Time not published yet"
+    },
+    {
+      "name": "Nieuwjaarsduik Heeg",
+      "link": "https://www.friesland.nl/nl/plannen/evenementen/agenda/2387249989/nieuwjaarsduik-1",
+      "category": "event",
+      "city": "Heeg",
+      "icon": "🐻‍❄️",
+      "color": "#7E57C2",
+      "coordinates": [52.965475502242974, 5.604048592720137],
+      "description": "1 Jan, sign-up on site from 15:30, dive 16:00. Free. Showers at 't Sylhûs, then soup, hot chocolate or a New Year's drink"
     },
     {
       "name": "Nieuwjaarsduik Hindeloopen",
+      "link": "https://gerke.jouwweb.nl/",
       "category": "event",
       "city": "Hindeloopen",
       "icon": "🐻‍❄️",
       "color": "#7E57C2",
       "coordinates": [52.944056366087814, 5.401986567369356],
-      "description": "Into the IJsselmeer from the old harbour, early afternoon, with the borrel in Café de Boekanier after"
+      "description": "Listed for 1 Jan 2027 at Café de Boekanier. Time not published yet"
+    },
+    {
+      "name": "Vuurwerk Easterein",
+      "link": "https://www.grootsneek.nl/nieuws/algemeen/150618/acht-locaties-in-sudwest-fryslan-krijgen-ontheffing-voor-vuurwerk-tijdens-jaarwisseling",
+      "category": "event",
+      "city": "Easterein",
+      "icon": "🎆",
+      "color": "#7E57C2",
+      "coordinates": [53.09305807914208, 5.621033880751466],
+      "description": "31 Dec 18:00-18:20 kids' fireworks, 1 Jan 01:00-01:30 main show. Approximate marker: the permit says \"Sjaardaleane (weiland)\""
+    },
+    {
+      "name": "Vuurwerk Ysbrechtum",
+      "link": "https://www.grootsneek.nl/nieuws/algemeen/150618/acht-locaties-in-sudwest-fryslan-krijgen-ontheffing-voor-vuurwerk-tijdens-jaarwisseling",
+      "category": "event",
+      "city": "Ysbrechtum",
+      "icon": "🎆",
+      "color": "#7E57C2",
+      "coordinates": [53.04167234306759, 5.636680432077098],
+      "description": "31 Dec 18:00-18:30. Approximate marker at the village hall It Nije Formidden: the permit says \"Sportveld\", which is next to the hall"
+    },
+    {
+      "name": "Vuurwerk Heeg",
+      "link": "https://www.grootsneek.nl/nieuws/algemeen/150618/acht-locaties-in-sudwest-fryslan-krijgen-ontheffing-voor-vuurwerk-tijdens-jaarwisseling",
+      "category": "event",
+      "city": "Heeg",
+      "icon": "🎆",
+      "color": "#7E57C2",
+      "coordinates": [52.97540776282863, 5.606298714367046],
+      "description": "1 Jan 00:00-01:00. The permit says \"Sportveld\"; marker at Sportpark Heech, the village football ground"
+    },
+    {
+      "name": "Vuurwerk Molkwerum",
+      "link": "https://www.grootsneek.nl/nieuws/algemeen/150618/acht-locaties-in-sudwest-fryslan-krijgen-ontheffing-voor-vuurwerk-tijdens-jaarwisseling",
+      "category": "event",
+      "city": "Molkwerum",
+      "icon": "🎆",
+      "color": "#7E57C2",
+      "coordinates": [52.900632004858764, 5.398752554836868],
+      "description": "1 Jan 00:00-00:30. Approximate marker: the permit says \"Tsjerkestrjitte (weiland)\""
     },
     {
       "name": "De Hinde",
@@ -365,7 +412,6 @@
     {
       "name": "Sneek town walk",
       "wiki": "https://nl.wikipedia.org/wiki/Waterpoort_(Sneek)",
-      "link": "https://www.friesscheepvaartmuseum.nl/",
       "category": "walk",
       "city": "Sneek",
       "icon": "🥾",
@@ -490,13 +536,23 @@
     },
     {
       "name": "Zwemcentrum De Welle",
-      "link": "https://www.sportbedrijfdrachten.nl/zwemmen",
+      "link": "https://www.zwemcentrumdewelle.nl/",
       "category": "sport",
       "city": "Drachten",
       "icon": "🏊",
       "color": "#1E88E5",
       "coordinates": [53.11352879443593, 6.087688582875939],
       "description": "The largest pool complex in the north: a 50 m lane pool, a slide, whirlpool and bubble bath, a toddler pool with fountain, and an outdoor pool. More sport than spa"
+    },
+    {
+      "name": "Zwembad de Blauwe Golf",
+      "link": "https://www.bvsport.nl/accommodation/zwembad-de-blauwe-golf/",
+      "category": "sport",
+      "city": "Leeuwarden",
+      "icon": "🏊",
+      "color": "#1E88E5",
+      "coordinates": [53.212729810755576, 5.789638684655266],
+      "description": "Subtropical pool: wave pool, water slides, extra-warm whirlpools, a toddler area and a 25 m lane pool. Buy tickets online"
     },
     {
       "name": "Decemberlicht",
@@ -506,7 +562,7 @@
       "icon": "🥾",
       "color": "#C0CA33",
       "coordinates": [53.203281735261825, 5.791255053899095],
-      "description": "Free 1.5 km light route: fifteen facades with quotations, poems and light objects, 45 to 60 min, evenings. Follow the blue lantern light. Maps at the Visitor Center, walk starts at Kleine Kerkstraat"
+      "description": "Free light route, 15 Dec–3 Jan, evenings. 18 stops with poems, quotations and projections, now through the Prinsentuin. Starts at the corner of Kleine Kerkstraat and the Heer Ivostraatje"
     },
     {
       "name": "Paviljoen 't Mar, Mirnser Klif",
@@ -522,7 +578,7 @@
     {
       "name": "Rijsterbos",
       "wiki": "https://nl.wikipedia.org/wiki/Rijsterbos",
-      "link": "https://www.waterlandvanfriesland.nl/nl/blogs/9x-wandelen-in-gaasterland",
+      "link": "https://www.itfryskegea.nl/gebieden/rysterbosk/",
       "category": "walk",
       "city": "Rijs",
       "icon": "🌲",
@@ -533,7 +589,7 @@
     {
       "name": "Oudemirdumer Klif",
       "wiki": "https://nl.wikipedia.org/wiki/Oudemirdumer_Klif",
-      "link": "https://www.waterlandvanfriesland.nl/nl/blogs/9x-wandelen-in-gaasterland",
+      "link": "https://www.natuurmonumenten.nl/natuurgebieden/oudemirdumerklif",
       "category": "viewpoint",
       "city": "Oudemirdum",
       "icon": "⛰️",
